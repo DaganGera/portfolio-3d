@@ -1,0 +1,44 @@
+[
+  {
+    "id": "neural-engine",
+    "title": "Neural Analytics Engine",
+    "description": "Explaining the problem statement, architecture decisions, and successful outcomes. This system processed millions of records in real-time using an event-driven microservices architecture.",
+    "tech": [
+      "React",
+      "Three.js",
+      "Zustand"
+    ],
+    "links": {
+      "github": "#github-neural",
+      "live": "#live-neural"
+    }
+  },
+  {
+    "id": "quantum-dashboard",
+    "title": "Quantum Data Dashboard",
+    "description": "A high-performance observability dashboard built for enterprise scale. Features include sub-second rendering of massive datasets using canvas rendering techniques.",
+    "tech": [
+      "TypeScript",
+      "WebGL",
+      "Tailwind CSS"
+    ],
+    "links": {
+      "github": "#github-quantum",
+      "live": "#live-quantum"
+    }
+  },
+  {
+    "id": "stellar-api",
+    "title": "Stellar Gateway API",
+    "description": "A robust, scalable API gateway handling authentication, rate-limiting, and routing for dozens of underlying microservices.",
+    "tech": [
+      "Node.js",
+      "Redis",
+      "Docker"
+    ],
+    "links": {
+      "github": "#github-stellar",
+      "live": "#live-stellar"
+    }
+  }
+]
